@@ -7,7 +7,7 @@
 [![CTF](https://img.shields.io/badge/CTF-THEM%3F!%202026-e74c3c.svg?style=for-the-badge&logo=target)]()
 [![Solved Tasks](https://img.shields.io/badge/tasks%20solved-16%20%2F%2016-2ecc71.svg?style=for-the-badge&logo=checkmarx)]()
 [![Languages](https://img.shields.io/badge/writeups-RU%20%7C%20EN-3498db.svg?style=for-the-badge&logo=translate)]()
-[![License](https://img.shields.io/badge/license-MIT-f39c12.svg?style=for-the-badge)](LICENSE)
+[![License: All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved%20%7C%20No--AI-red.svg?style=for-the-badge)](LICENSE)
 
 *All writeups feature detailed step-by-step methodology, vulnerability analysis, reproduction scripts, and key lessons learned.*
 
@@ -85,7 +85,7 @@ During the competition, the following toolchains were utilized:
 THEM-CTF_2026-writeups/
 ├── WRITEUPS_INDEX.md                           # Quick jump index
 ├── README.md                                   # Main presentation catalog
-├── LICENSE                                     # MIT License
+├── LICENSE                                     # All Rights Reserved / No-AI License
 ├── A Cute Magical Router Gateway/              # [Web] writeup_en.md, writeup_ru.md
 ├── Ancient Signals/                            # [Crypto/Signals]
 ├── Baby Shellcode/                             # [Pwn/Shellcode]
@@ -108,4 +108,4 @@ THEM-CTF_2026-writeups/
 
 ## 📄 License
 
-This collection of writeups is licensed under the [MIT License](LICENSE). Challenge files, binaries, and prompts remain the intellectual property of the THEM?! CTF 2026 organizers.
+This collection of original writeups is **All Rights Reserved** — no unauthorized forking, copying, modification, redistribution, or AI/ML training/scraping without explicit written permission from [MikhaelCat](https://github.com/MikhaelCat). See [`LICENSE`](LICENSE) (including EU DSM Directive Art. 4(3) TDM opt-out). Challenge files, binaries, and prompts remain the intellectual property of the THEM?! CTF 2026 organizers.
